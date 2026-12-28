@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { QUESTIONS } from "./questions";
 
 async function updateState(patch) {
@@ -113,6 +114,7 @@ function Shell({ children, mode }) {
           </span>
         </div>
         <div className="top-actions">
+          <Link className="ghost-button" href={mode === "admin" ? "/tts/admin" : "/tts"}>TTS Rebutan</Link>
           <span className="live-dot">● Live session</span>
           <span className="admin-label">
             {mode === "admin" ? "Controller" : "Player"}
